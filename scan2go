@@ -1,1 +1,17 @@
 
+{
+  "trailers": [
+    {
+      "id": 1,
+      "movieId": 15,
+      "title": "scan2go",
+      "imageUrl": "https://images.plex.tv/photo?size=large-1280&url=https:%2F%2Fmetadata-static.plex.tv%2Fe%2Fgracenote%2Fec2ee179bf4ffa26dc90361c9997e94c.jpg",
+      "videoUrl": "https://archive.org/download/lv_0_20261122115731/lv_0_20261122115731.mp4",
+      "duration": "",
+      "types": [
+        "shortcut"
+      ],
+      "isUpcoming": false
+    }
+  ]
+}
