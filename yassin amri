@@ -1,1 +1,17 @@
 
+{
+  "trailers": [
+    {
+      "id": 1,
+      "movieId": 16,
+      "title": "mr.yassin amri",
+      "imageUrl": "https://bladna24.ma/wp-content/uploads/2024/10/khou-khwatatou.jpg",
+      "videoUrl": "https://archive.org/download/lv_0__20261126/lv_0_%D9%A2%D9%A0%D9%A2%D9%A6%D9%A1%D9%A1%D9%A2%D9%A6%D9%A1%D9%A6%D9%A4%D9%A9%D9%A3%D9%A8.mp4",
+      "duration": "",
+      "types": [
+        "shortcut"
+      ],
+      "isUpcoming": false
+    }
+  ]
+}
