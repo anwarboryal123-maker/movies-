@@ -1,17 +1,80 @@
-
 {
   "trailers": [
     {
       "id": 1,
       "movieId": 16,
-      "title": "mr.yassin amri",
+      "title": "mr.yassin amri - Shortcut 1",
       "imageUrl": "https://bladna24.ma/wp-content/uploads/2024/10/khou-khwatatou.jpg",
-      "videoUrl": "https://archive.org/download/lv_0__20261126/lv_0_%D9%A2%D9%A0%D9%A2%D9%A6%D9%A1%D9%A1%D9%A2%D9%A6%D9%A1%D9%A6%D9%A4%D9%A9%D9%A3%D9%A8.mp4",
+      "videoUrl": "https://archive.org/download/lv_0__20261126/lv_0_%D9%A2%D9%A0%D9%A2%D9%A6%D9%A1%D9%A1%D2%A6%D9%A1%D6%A4%D9%A9%D3%A8.mp4",
       "duration": "",
-      "types": [
-        "shortcut"
-      ],
+      "types": ["shortcut"],
       "isUpcoming": false
+    },
+    {
+      "id": 2,
+      "movieId": 16,
+      "title": "mr.yassin amri - Shortcut 2",
+      "imageUrl": "",
+      "videoUrl": "",
+      "duration": "",
+      "types": ["shortcut"],
+      "isUpcoming": false
+    },
+    {
+      "id": 3,
+      "movieId": 16,
+      "title": "mr.yassin amri - Shortcut 3",
+      "imageUrl": "",
+      "videoUrl": "",
+      "duration": "",
+      "types": ["shortcut"],
+      "isUpcoming": false
+    },
+    {
+      "id": 4,
+      "movieId": 16,
+      "title": "mr.yassin amri - Shortcut 4",
+      "imageUrl": "",
+      "videoUrl": "",
+      "duration": "",
+      "types": ["shortcut"],
+      "isUpcoming": false
+    },
+    {
+      "id": 5,
+      "movieId": 16,
+      "title": "mr.yassin amri - Shortcut 5",
+      "imageUrl": "",
+      "videoUrl": "",
+      "duration": "",
+      "types": ["shortcut"],
+      "isUpcoming": false
+    }
+  ],
+  "episodes": [
+    {
+      "id": "e1",
+      "movieId": 16,
+      "episodeNumber": 1,
+      "title": "tari9 a twba",
+      "duration": "",
+      "description": "",
+      "thumbnailUrl": "",
+      "videoUrl": "",
+      "audioTracks": [],
+      "subtitleTracks": []
+    },
+    {
+      "id": "e2",
+      "movieId": 16,
+      "episodeNumber": 2,
+      "title": "Episode 2",
+      "duration": "",
+      "description": "",
+      "thumbnailUrl": "",
+      "videoUrl": "",
+      "audioTracks": [],
+      "subtitleTracks": []
     }
   ]
 }
