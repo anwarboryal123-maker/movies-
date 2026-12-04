@@ -10,8 +10,8 @@
       "isActive": true,
       "subscription": {
         "durationMonths": 1,
-        "startDate": "2026-11-02",
-        "endDate": "2026-11-03"
+        "startDate": "2026-12-02",
+        "endDate": "2026-1-01"
       }
     },
     {
