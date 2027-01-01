@@ -20,9 +20,9 @@
       "movieId": 8,
       "season": 1,
       "seasonName": {
-        "ar": "الموسم الأول - الكتب",
-        "en": "Season 1 - Books",
-        "fr": "Saison 1 - Livres"
+        "ar": "الموسم الأول ",
+        "en": "Season 1 ",
+        "fr": "Saison 1 "
       },
       "episodeNumber": 1,
       "title": "1. ROMANCE DAWN",
