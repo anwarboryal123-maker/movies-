@@ -18,8 +18,11 @@
     {
       "id": "s1e1",
       "movieId": 8,
-      "season": 1,
-      "seasonName": " books",
+      "seasonName": {
+    "ar": "الموسم الأول - الكتب",
+    "en": "Season 1 - Books",
+    "fr": "Saison 1 - Livres"
+  },
       "episodeNumber": 1,
       "title": "1. ROMANCE DAWN",
       "duration": "1h 6m",
